@@ -12,7 +12,7 @@ OC.L10N.register(
     "Upload Monitor" : "Uppladdningsövervakning",
     "No new uploads in %1$s" : "Inga nya uppladdningar i %1$s",
     "No new files have been uploaded to %1$s since %2$s." : "Inga nya filer har laddats upp till %1$s sedan %2$s.",
-    "No new files have been uploaded to %1$s since this rule was created (never detected)." : "Inga nya filer har laddats upp till %1$s sedan regeln skapades (ingen uppladdning har identifierats).",
+    "No new files have been uploaded to %1$s since this rule was created (never detected)." : "Inga nya filer har laddats upp till %1$s sedan regeln skapades (ingen uppladdning har upptäckts).",
     "Watched folder %1$s no longer exists" : "Den bevakade mappen %1$s finns inte längre",
     "The folder %1$s could not be found anymore. You may want to remove this watch rule." : "Mappen %1$s kunde inte längre hittas. Du kanske vill ta bort denna bevakningsregel.",
     "Monitor directories for upload inactivity" : "Övervaka mappar för uteblivna uppladdningar",
