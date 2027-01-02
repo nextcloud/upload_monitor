@@ -23,3 +23,5 @@ c449d5635567286ee197a082598bc867 update-nextcloud-ocp-matrix.yml
 24eeefce30ee7ccc4c1b14c41b8adbeb npm-build.yml
 b94c760c43cf8db9c847a762380de876 appstore-build-publish.yml
 7ba4e6b584196dc093441c7a7c86d13c release-relay.yml
+ea52a16c71081514a41df3e15364ef82 ai-policy.yml
+4d9093262d8e4cd6b49eb1b2fca074ca rector-apply.yml
